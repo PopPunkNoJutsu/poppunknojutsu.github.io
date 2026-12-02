@@ -1,6 +1,15 @@
 // Generated from catalog.json. New uploads are synced by GitHub Actions.
-const CHANNEL = {"channelId": "UCroKf5_gPSKi63fmIl7OymQ", "lastCheckedDate": "2026-12-01"};
+const CHANNEL = {"channelId": "UCroKf5_gPSKi63fmIl7OymQ", "lastCheckedDate": "2026-12-02"};
 const COVERS = [
+  {
+    "youtubeId": "0ysI-PJjdHg",
+    "rawTitle": "「DON’T YOU SEE!」English Ver - Dragon Ball GT ED 2 | PopPunk no Jutsu",
+    "title": "DON’T YOU SEE!",
+    "anime": "Dragon Ball GT ED 2",
+    "series": "DRAGON BALL",
+    "style": "English covers",
+    "publishedAt": "2026-12-01T22:00:02+00:00"
+  },
   {
     "youtubeId": "MuGv1gaJjQ8",
     "rawTitle": "「Undefeatable」Anime Opening - Sonic Frontiers (2022) | PopPunk no Jutsu",
