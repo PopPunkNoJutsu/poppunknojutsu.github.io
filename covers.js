@@ -2,6 +2,15 @@
 const CHANNEL = {"channelId": "UCroKf5_gPSKi63fmIl7OymQ", "lastCheckedDate": "2026-12-03"};
 const COVERS = [
   {
+    "youtubeId": "zmiwu7svJKw",
+    "rawTitle": "「sky & blue」English Ver - Black Clover OP 8 | PopPunk no Jutsu",
+    "title": "sky & blue",
+    "anime": "Black Clover OP 8",
+    "series": "BLACK CLOVER",
+    "style": "English covers",
+    "publishedAt": "2026-12-03T22:00:37+00:00"
+  },
+  {
     "youtubeId": "apiWsMhSCxg",
     "rawTitle": "「JUSTadICE」English Ver - Black Clover OP 7 | PopPunk no Jutsu",
     "title": "JUSTadICE",
