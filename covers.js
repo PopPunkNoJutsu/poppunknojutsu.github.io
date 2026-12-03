@@ -1,6 +1,15 @@
 // Generated from catalog.json. New uploads are synced by GitHub Actions.
-const CHANNEL = {"channelId": "UCroKf5_gPSKi63fmIl7OymQ", "lastCheckedDate": "2026-12-02"};
+const CHANNEL = {"channelId": "UCroKf5_gPSKi63fmIl7OymQ", "lastCheckedDate": "2026-12-03"};
 const COVERS = [
+  {
+    "youtubeId": "apiWsMhSCxg",
+    "rawTitle": "「JUSTadICE」English Ver - Black Clover OP 7 | PopPunk no Jutsu",
+    "title": "JUSTadICE",
+    "anime": "Black Clover OP 7",
+    "series": "BLACK CLOVER",
+    "style": "English covers",
+    "publishedAt": "2026-12-02T22:00:25+00:00"
+  },
   {
     "youtubeId": "0ysI-PJjdHg",
     "rawTitle": "「DON’T YOU SEE!」English Ver - Dragon Ball GT ED 2 | PopPunk no Jutsu",
