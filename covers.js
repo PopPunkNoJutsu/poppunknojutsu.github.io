@@ -2,6 +2,15 @@
 const CHANNEL = {"channelId": "UCroKf5_gPSKi63fmIl7OymQ", "lastCheckedDate": "2026-12-04"};
 const COVERS = [
   {
+    "youtubeId": "JlH5Xj73lp0",
+    "rawTitle": "「Open Your Heart」Anime Opening - Sonic Adventure (1998) | PopPunk no Jutsu",
+    "title": "Open Your Heart",
+    "anime": "Sonic Adventure (1998)",
+    "series": "SONIC THE HEDGEHOG",
+    "style": "English covers",
+    "publishedAt": "2026-12-04T22:00:08+00:00"
+  },
+  {
     "youtubeId": "zmiwu7svJKw",
     "rawTitle": "「sky & blue」English Ver - Black Clover OP 8 | PopPunk no Jutsu",
     "title": "sky & blue",
