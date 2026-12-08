@@ -2,6 +2,14 @@
 const CHANNEL = {"channelId": "UCroKf5_gPSKi63fmIl7OymQ", "lastCheckedDate": "2026-12-08"};
 const COVERS = [
   {
+    "youtubeId": "2KowEM-RNDE",
+    "rawTitle": "「Hitori Ja Nai」English Ver - Dragon Ball GT ED 1 | PopPunk no Jutsu",
+    "title": "Hitori Ja Nai",
+    "anime": "Dragon Ball GT ED 1",
+    "series": "DRAGON BALL",
+    "style": "English covers"
+  },
+  {
     "youtubeId": "JlH5Xj73lp0",
     "rawTitle": "「Open Your Heart」Anime Opening - Sonic Adventure (1998) | PopPunk no Jutsu",
     "title": "Open Your Heart",
