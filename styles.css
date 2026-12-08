@@ -55,3 +55,12 @@
 .ticker-row{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:inherit;max-width:100%;text-align:center}
 .ticker-row>span{min-width:0;overflow-wrap:anywhere}
 @media(max-width:740px){.ticker{flex-direction:column;justify-content:center;gap:8px;padding:14px 12px;letter-spacing:.06em;line-height:1.5}.ticker-row{gap:6px 10px}.ticker-divider{display:none}.ticker b{font-size:15px;flex:none}}
+
+
+/* Swap only channel artwork; retain each image's existing dimensions. */
+.theme-art-light { display: none; }
+:root[data-theme="light"] .theme-art-default { display: none; }
+:root[data-theme="light"] .theme-art-light { display: block; }
+@media (max-width: 740px) {
+  :root[data-theme="light"] .about-logo.theme-art-light { display: none; }
+}
