@@ -1,5 +1,5 @@
 // Generated from catalog.json. New uploads are synced by GitHub Actions.
-const CHANNEL = {"channelId": "UCroKf5_gPSKi63fmIl7OymQ", "lastCheckedDate": "2026-12-08"};
+const CHANNEL = {"channelId": "UCroKf5_gPSKi63fmIl7OymQ", "lastCheckedDate": "2026-12-09"};
 const COVERS = [
   {
     "youtubeId": "2KowEM-RNDE",
@@ -7,7 +7,8 @@ const COVERS = [
     "title": "Hitori Ja Nai",
     "anime": "Dragon Ball GT ED 1",
     "series": "DRAGON BALL",
-    "style": "English covers"
+    "style": "English covers",
+    "publishedAt": "2026-12-08T22:00:36+00:00"
   },
   {
     "youtubeId": "JlH5Xj73lp0",
