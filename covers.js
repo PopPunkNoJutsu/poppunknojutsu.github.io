@@ -1,6 +1,15 @@
 // Generated from catalog.json. New uploads are synced by GitHub Actions.
-const CHANNEL = {"channelId": "UCroKf5_gPSKi63fmIl7OymQ", "lastCheckedDate": "2026-12-09"};
+const CHANNEL = {"channelId": "UCroKf5_gPSKi63fmIl7OymQ", "lastCheckedDate": "2026-12-10"};
 const COVERS = [
+  {
+    "youtubeId": "b0JG-QeBs4I",
+    "rawTitle": "「RiGHT NOW」English Ver - Black Clover OP 9 | PopPunk no Jutsu",
+    "title": "RiGHT NOW",
+    "anime": "Black Clover OP 9",
+    "series": "BLACK CLOVER",
+    "style": "English covers",
+    "publishedAt": "2026-12-09T22:00:04+00:00"
+  },
   {
     "youtubeId": "2KowEM-RNDE",
     "rawTitle": "「Hitori Ja Nai」English Ver - Dragon Ball GT ED 1 | PopPunk no Jutsu",
