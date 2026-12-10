@@ -2,6 +2,15 @@
 const CHANNEL = {"channelId": "UCroKf5_gPSKi63fmIl7OymQ", "lastCheckedDate": "2026-12-10"};
 const COVERS = [
   {
+    "youtubeId": "LVnZNc_R2M0",
+    "rawTitle": "「Stories」English Ver - Black Clover OP 11 | PopPunk no Jutsu",
+    "title": "Stories",
+    "anime": "Black Clover OP 11",
+    "series": "BLACK CLOVER",
+    "style": "English covers",
+    "publishedAt": "2026-12-10T22:00:05+00:00"
+  },
+  {
     "youtubeId": "b0JG-QeBs4I",
     "rawTitle": "「RiGHT NOW」English Ver - Black Clover OP 9 | PopPunk no Jutsu",
     "title": "RiGHT NOW",
