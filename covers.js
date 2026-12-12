@@ -1,6 +1,15 @@
 // Generated from catalog.json. New uploads are synced by GitHub Actions.
-const CHANNEL = {"channelId": "UCroKf5_gPSKi63fmIl7OymQ", "lastCheckedDate": "2026-12-11"};
+const CHANNEL = {"channelId": "UCroKf5_gPSKi63fmIl7OymQ", "lastCheckedDate": "2026-12-12"};
 const COVERS = [
+  {
+    "youtubeId": "PcYdDrJInJU",
+    "rawTitle": "「I Am... All of Me」Anime Opening Ver. - Shadow the Hedgehog (2005) Main Theme | PopPunk no Jutsu",
+    "title": "I Am... All of Me",
+    "anime": "Shadow the Hedgehog (2005) Main Theme",
+    "series": "SONIC THE HEDGEHOG",
+    "style": "English covers",
+    "publishedAt": "2026-12-11T22:00:17+00:00"
+  },
   {
     "youtubeId": "LVnZNc_R2M0",
     "rawTitle": "「Stories」English Ver - Black Clover OP 11 | PopPunk no Jutsu",
