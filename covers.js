@@ -2,6 +2,15 @@
 const CHANNEL = {"channelId": "UCroKf5_gPSKi63fmIl7OymQ", "lastCheckedDate": "2026-12-15"};
 const COVERS = [
   {
+    "youtubeId": "SHgH0cUmOPw",
+    "rawTitle": "「Pledge of Z」English Ver - Dragon Ball Z: Resurrection ‘F’ Movie ED | PopPunk no Jutsu",
+    "title": "Pledge of Z",
+    "anime": "Dragon Ball Z: Resurrection ‘F’ Movie ED",
+    "series": "DRAGON BALL",
+    "style": "English covers",
+    "publishedAt": "2026-12-15T22:00:12+00:00"
+  },
+  {
     "youtubeId": "PcYdDrJInJU",
     "rawTitle": "「I Am... All of Me」Anime Opening Ver. - Shadow the Hedgehog (2005) Main Theme | PopPunk no Jutsu",
     "title": "I Am... All of Me",
