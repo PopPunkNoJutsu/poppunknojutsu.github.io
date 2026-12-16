@@ -2,6 +2,15 @@
 const CHANNEL = {"channelId": "UCroKf5_gPSKi63fmIl7OymQ", "lastCheckedDate": "2026-12-16"};
 const COVERS = [
   {
+    "youtubeId": "rqOUz8XZZJo",
+    "rawTitle": "「Grandeur」English Ver - Black Clover OP 13 | PopPunk no Jutsu",
+    "title": "Grandeur",
+    "anime": "Black Clover OP 13",
+    "series": "BLACK CLOVER",
+    "style": "English covers",
+    "publishedAt": "2026-12-16T22:00:18+00:00"
+  },
+  {
     "youtubeId": "SHgH0cUmOPw",
     "rawTitle": "「Pledge of Z」English Ver - Dragon Ball Z: Resurrection ‘F’ Movie ED | PopPunk no Jutsu",
     "title": "Pledge of Z",
