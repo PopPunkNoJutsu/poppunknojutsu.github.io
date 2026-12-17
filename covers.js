@@ -2,6 +2,15 @@
 const CHANNEL = {"channelId": "UCroKf5_gPSKi63fmIl7OymQ", "lastCheckedDate": "2026-12-17"};
 const COVERS = [
   {
+    "youtubeId": "R6BFYFyvtV0",
+    "rawTitle": "「Everlasting Shine」English Ver - Black Clover OP 12 | PopPunk no Jutsu",
+    "title": "Everlasting Shine",
+    "anime": "Black Clover OP 12",
+    "series": "BLACK CLOVER",
+    "style": "English covers",
+    "publishedAt": "2026-12-17T22:00:22+00:00"
+  },
+  {
     "youtubeId": "rqOUz8XZZJo",
     "rawTitle": "「Grandeur」English Ver - Black Clover OP 13 | PopPunk no Jutsu",
     "title": "Grandeur",
