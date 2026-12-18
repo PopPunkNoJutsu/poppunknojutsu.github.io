@@ -2,6 +2,15 @@
 const CHANNEL = {"channelId": "UCroKf5_gPSKi63fmIl7OymQ", "lastCheckedDate": "2026-12-18"};
 const COVERS = [
   {
+    "youtubeId": "K-XEoiZ8vHA",
+    "rawTitle": "「Endless Possibility」Anime Opening - Sonic Unleashed (2008) | PopPunk no Jutsu",
+    "title": "Endless Possibility",
+    "anime": "Sonic Unleashed (2008)",
+    "series": "SONIC THE HEDGEHOG",
+    "style": "English covers",
+    "publishedAt": "2026-12-18T22:00:17+00:00"
+  },
+  {
     "youtubeId": "R6BFYFyvtV0",
     "rawTitle": "「Everlasting Shine」English Ver - Black Clover OP 12 | PopPunk no Jutsu",
     "title": "Everlasting Shine",
