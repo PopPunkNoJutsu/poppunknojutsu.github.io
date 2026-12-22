@@ -2,6 +2,15 @@
 const CHANNEL = {"channelId": "UCroKf5_gPSKi63fmIl7OymQ", "lastCheckedDate": "2026-12-22"};
 const COVERS = [
   {
+    "youtubeId": "wRwop1Eo5wE",
+    "rawTitle": "「Yura Yura | Swaying」 English Ver - Naruto OP 9 | PopPunk no Jutsu",
+    "title": "Yura Yura | Swaying",
+    "anime": "Naruto OP 9",
+    "series": "NARUTO",
+    "style": "English covers",
+    "publishedAt": "2026-12-22T22:00:37+00:00"
+  },
+  {
     "youtubeId": "K-XEoiZ8vHA",
     "rawTitle": "「Endless Possibility」Anime Opening - Sonic Unleashed (2008) | PopPunk no Jutsu",
     "title": "Endless Possibility",
