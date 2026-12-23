@@ -2,6 +2,15 @@
 const CHANNEL = {"channelId": "UCroKf5_gPSKi63fmIl7OymQ", "lastCheckedDate": "2026-12-23"};
 const COVERS = [
   {
+    "youtubeId": "wgSrOYd2PkA",
+    "rawTitle": "「Over Soul」English ver - Shaman King OP 1 | PopPunk no Jutsu",
+    "title": "Over Soul",
+    "anime": "Shaman King OP 1",
+    "series": "OTHER",
+    "style": "English covers",
+    "publishedAt": "2026-12-23T22:00:40+00:00"
+  },
+  {
     "youtubeId": "wRwop1Eo5wE",
     "rawTitle": "「Yura Yura | Swaying」 English Ver - Naruto OP 9 | PopPunk no Jutsu",
     "title": "Yura Yura | Swaying",
