@@ -2,6 +2,15 @@
 const CHANNEL = {"channelId": "UCroKf5_gPSKi63fmIl7OymQ", "lastCheckedDate": "2026-12-24"};
 const COVERS = [
   {
+    "youtubeId": "xd4ipVAhYo0",
+    "rawTitle": "「Black Catcher」English Ver - Black Clover OP 10 | PopPunk no Jutsu",
+    "title": "Black Catcher",
+    "anime": "Black Clover OP 10",
+    "series": "BLACK CLOVER",
+    "style": "English covers",
+    "publishedAt": "2026-12-24T22:00:07+00:00"
+  },
+  {
     "youtubeId": "wgSrOYd2PkA",
     "rawTitle": "「Over Soul」English ver - Shaman King OP 1 | PopPunk no Jutsu",
     "title": "Over Soul",
