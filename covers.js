@@ -1,6 +1,15 @@
 // Generated from catalog.json. New uploads are synced by GitHub Actions.
-const CHANNEL = {"channelId": "UCroKf5_gPSKi63fmIl7OymQ", "lastCheckedDate": "2026-12-25"};
+const CHANNEL = {"channelId": "UCroKf5_gPSKi63fmIl7OymQ", "lastCheckedDate": "2026-12-26"};
 const COVERS = [
+  {
+    "youtubeId": "cw193pD1x9c",
+    "rawTitle": "「Reach for the Stars」Anime Opening - Sonic Colors (2010) | PopPunk no Jutsu",
+    "title": "Reach for the Stars",
+    "anime": "Sonic Colors (2010)",
+    "series": "SONIC THE HEDGEHOG",
+    "style": "English covers",
+    "publishedAt": "2026-12-25T22:00:21+00:00"
+  },
   {
     "youtubeId": "xd4ipVAhYo0",
     "rawTitle": "「Black Catcher」English Ver - Black Clover OP 10 | PopPunk no Jutsu",
