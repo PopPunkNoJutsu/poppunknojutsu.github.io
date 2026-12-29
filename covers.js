@@ -2,6 +2,15 @@
 const CHANNEL = {"channelId": "UCroKf5_gPSKi63fmIl7OymQ", "lastCheckedDate": "2026-12-29"};
 const COVERS = [
   {
+    "youtubeId": "7UmldQpG0Gg",
+    "rawTitle": "「Simple and Clean」Anime Opening Ver. - Kingdom Hearts (2002) Main Theme | PopPunk no Jutsu",
+    "title": "Simple and Clean",
+    "anime": "Kingdom Hearts (2002) Main Theme",
+    "series": "OTHER",
+    "style": "English covers",
+    "publishedAt": "2026-12-29T22:00:03+00:00"
+  },
+  {
     "youtubeId": "cw193pD1x9c",
     "rawTitle": "「Reach for the Stars」Anime Opening - Sonic Colors (2010) | PopPunk no Jutsu",
     "title": "Reach for the Stars",
