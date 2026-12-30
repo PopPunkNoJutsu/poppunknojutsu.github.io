@@ -2,6 +2,15 @@
 const CHANNEL = {"channelId": "UCroKf5_gPSKi63fmIl7OymQ", "lastCheckedDate": "2026-12-30"};
 const COVERS = [
   {
+    "youtubeId": "DFY3YTbI1jA",
+    "rawTitle": "「To Be Shaman King」English Dub Full ver - Shaman King OP | PopPunk no Jutsu",
+    "title": "To Be Shaman King",
+    "anime": "Shaman King OP",
+    "series": "OTHER",
+    "style": "English covers",
+    "publishedAt": "2026-12-30T22:00:19+00:00"
+  },
+  {
     "youtubeId": "7UmldQpG0Gg",
     "rawTitle": "「Simple and Clean」Anime Opening Ver. - Kingdom Hearts (2002) Main Theme | PopPunk no Jutsu",
     "title": "Simple and Clean",
