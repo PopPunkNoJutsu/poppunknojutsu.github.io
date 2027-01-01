@@ -1,6 +1,15 @@
 // Generated from catalog.json. New uploads are synced by GitHub Actions.
-const CHANNEL = {"channelId": "UCroKf5_gPSKi63fmIl7OymQ", "lastCheckedDate": "2026-12-31"};
+const CHANNEL = {"channelId": "UCroKf5_gPSKi63fmIl7OymQ", "lastCheckedDate": "2027-01-01"};
 const COVERS = [
+  {
+    "youtubeId": "cjEKXswZJWA",
+    "rawTitle": "「HARUKA KANATA」English Ver - BLEACH ED 28 | PopPunk no Jutsu",
+    "title": "HARUKA KANATA",
+    "anime": "BLEACH ED 28",
+    "series": "BLEACH",
+    "style": "English covers",
+    "publishedAt": "2026-12-31T22:00:08+00:00"
+  },
   {
     "youtubeId": "DFY3YTbI1jA",
     "rawTitle": "「To Be Shaman King」English Dub Full ver - Shaman King OP | PopPunk no Jutsu",
